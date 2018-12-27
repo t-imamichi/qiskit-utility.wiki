@@ -93,3 +93,6 @@ $ source ~/envs/your_env/bin/activate
 (your_env)$ pip install qiskit    # clean install qiskit==0.7
 ... use qiskit 0.7 ...
 ```
+
+# Configure your credentials
+Follow the [official guide](https://github.com/Qiskit/qiskit/blob/master/doc/install.rst#configure-your-api-token-and-ibmq-credentials)
