@@ -65,7 +65,18 @@ $ source ~/envs/qiskit-0.6/bin/activate
 $ python3 -m venv ~/envs/qiskit-0.7
 $ source ~/envs/qiskit-0.7/bin/activate
 (qiskit-0.7)$ pip install -U pip wheel setuptools
-(qiskit-0.7)$ pip install qiskit==0.7 qiskit-aqua==0.4 notebook matplotlib 
+(qiskit-0.7)$ pip install qiskit qiskit-aqua notebook matplotlib 
+```
+
+## Additional step for Windows
+
+Aqua depends on [CVXOPT](https://cvxopt.org) and its binary for Windows requires a special build of Numpy.
+You need to download and install a relevant numpy wheel in the following link.
+- https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
+
+For example, if you use Python 3.7 on Windows, you download "numpy-1.15.4+mkl-cp37-cp37m-win_amd64.whl" and install it as follows.
+```
+(qiskit-0.6 or qiskit-0.7)$ pip install numpy-1.15.4+mkl-cp37-cp37m-win_amd64.whl
 ```
 
 ## Upgrading 0.6 to 0.7
