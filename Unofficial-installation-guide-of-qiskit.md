@@ -2,7 +2,7 @@
 
 This is an unofficial installation guide of qiskit.
 Although there is an [official guide](https://github.com/Qiskit/qiskit/blob/master/doc/install.rst),
-I need to describe more details such as prerequisite components for each platform (Windows, macOS, Ubuntu Linux)
+I need to describe more details such as prerequisite components for each platform (Windows, macOS, Ubuntu)
 and Python virtual environment management.
 
 I suppose the following platforms in this guide.
