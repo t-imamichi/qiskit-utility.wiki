@@ -70,7 +70,7 @@ $ source ~/envs/qiskit-0.7/bin/activate
 
 ## Additional step for Windows
 
-Aqua depends on [CVXOPT](https://cvxopt.org) and its binary for Windows requires a special build of Numpy.
+Qiskit-aqua depends on [CVXOPT](https://cvxopt.org) and its binary for Windows requires a special build of Numpy.
 You need to download and install a relevant numpy wheel in the following link.
 - https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 
