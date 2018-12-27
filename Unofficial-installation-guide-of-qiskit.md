@@ -40,7 +40,7 @@ I use [venv](https://packaging.python.org/tutorials/installing-packages/#creatin
 
 You can create a new environment "my_env" and activate it as follows.
 ```
-(mac and Ubuntu)
+(macOS and Ubuntu)
 $ python3 -m venv /path/to/my_env
 $ source /path/to/my_env/bin/activate
 
@@ -68,7 +68,7 @@ $ source ~/envs/qiskit-0.7/bin/activate
 (qiskit-0.7)$ pip install qiskit qiskit-aqua notebook matplotlib 
 ```
 
-## Additional step for Windows
+### Additional step for Windows
 
 Qiskit-aqua depends on [CVXOPT](https://cvxopt.org) and its binary for Windows requires a special build of Numpy.
 You need to download and install a relevant numpy wheel in the following link.
@@ -80,7 +80,7 @@ For example, if you use Python 3.7 on Windows, you download "numpy-1.15.4+mkl-cp
 (qiskit-0.6 or qiskit-0.7)$ pip install numpy-1.15.4+mkl-cp37-cp37m-win_amd64.whl
 ```
 
-## Upgrading 0.6 to 0.7
+### Upgrading 0.6 to 0.7
 Upgrading qiskit 0.6 to 0.7 has an issue as reported [here](https://github.com/Qiskit/qiskit-terra/issues/1599).
 If you want to upgrade qiskit 0.6 in your environment, I recommend the following commands.
 ```
