@@ -82,7 +82,7 @@ For example, if you use Python 3.7 on Windows, you download "numpy-1.15.4+mkl-cp
 
 ### Upgrading 0.6 to 0.7
 Upgrading qiskit 0.6 to 0.7 has an issue as reported [here](https://github.com/Qiskit/qiskit-terra/issues/1599).
-If you want to upgrade qiskit 0.6 in your environment, I recommend the following commands.
+If you want to upgrade qiskit 0.6 in your environment, I recommend the following commands. Note that `pip install -U qiskit` does not work in this case.
 ```
 $ python3 -m venv ~/envs/your_env
 $ source ~/envs/your_env/bin/activate
