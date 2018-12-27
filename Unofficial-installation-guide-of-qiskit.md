@@ -34,8 +34,49 @@ $ apt install python3 libpython3-dev python3-venv
 ```
 
 # Python virtual environment management
+I recommend to use a virtual environment management for Python such as venv and pyenv.
+You can make environments with different qiskit versions.
+I use [venv](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) in this guide.
+
+You can create a new environment "my_env" and activate it as follows.
+```
+(mac and Ubuntu)
+$ python3 -m venv /path/to/my_env
+$ source /path/to/my_env/bin/activate
+
+(Windows)
+$ python -m venv \path\to\my_env
+$ \path\to\my_env\Scripts\activate
+```
+I show sample scripts for mac and Ubuntu in the following sections. Note that Windows users need to change them accordingly.
 
 # Qiskit
-## Windows
-## macOS
-## Ubuntu
+
+## 0.6
+```
+$ python3 -m venv ~/envs/qiskit-0.6
+$ source ~/envs/qiskit-0.6/bin/activate
+(qiskit-0.6)$ pip install -U pip wheel setuptools
+(qiskit-0.6)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
+```
+
+## 0.7
+```
+$ python3 -m venv ~/envs/qiskit-0.7
+$ source ~/envs/qiskit-0.7/bin/activate
+(qiskit-0.7)$ pip install -U pip wheel setuptools
+(qiskit-0.7)$ pip install qiskit==0.7 qiskit-aqua==0.4 notebook matplotlib 
+```
+
+## Upgrading 0.6 to 0.7
+Upgrading qiskit 0.6 to 0.7 has an issue as reported [here](https://github.com/Qiskit/qiskit-terra/issues/1599).
+If you want to upgrade qiskit 0.6 in your environment, I recommend the following commands.
+```
+$ python3 -m venv ~/envs/your_qiskit
+$ source ~/envs/your_qiskit/bin/activate
+(your_qiskit)$ pip install -U pip wheel setuptools
+(your_qiskit)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
+... (use qiskit 0.6.1)
+(your_qiskit)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
+(your_qiskit)$ pip install qiskit    # clean install qiskit==0.7
+```
