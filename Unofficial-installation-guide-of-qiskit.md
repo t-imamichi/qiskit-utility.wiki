@@ -48,7 +48,7 @@ $ source /path/to/my_env/bin/activate
 $ python -m venv \path\to\my_env
 $ \path\to\my_env\Scripts\activate
 ```
-I show sample scripts for mac and Ubuntu in the following sections. Note that Windows users need to change them accordingly.
+I show sample scripts for macOS and Ubuntu in the following sections. Note that Windows users need to change them accordingly.
 
 # Qiskit
 
