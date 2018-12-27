@@ -5,7 +5,7 @@ Although there is an [official guide](https://github.com/Qiskit/qiskit/blob/mast
 I need to describe more details such as prerequisite components for each platform (Windows, macOS, Ubuntu Linux)
 and Python virtual environment management.
 
-In this document, I suppose the following OSes.
+I suppose the following OSes in this document.
 - Windows: Windows 10 1804
 - macOS: High Sierra
 - Ubuntu: Ubuntu 18.04, 18.10
