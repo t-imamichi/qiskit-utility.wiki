@@ -76,7 +76,7 @@ You need to download and install a relevant numpy wheel in the following link.
 
 For example, if you use Python 3.7 on Windows, you download "numpy-1.15.4+mkl-cp37-cp37m-win_amd64.whl" and install it as follows.
 ```
-(qiskit-0.6 or qiskit-0.7)$ # after you install qiskit
+# after you install qiskit
 (qiskit-0.6 or qiskit-0.7)$ pip install numpy-1.15.4+mkl-cp37-cp37m-win_amd64.whl
 ```
 
