@@ -83,11 +83,11 @@ For example, if you use Python 3.7 on Windows, you download "numpy-1.15.4+mkl-cp
 Upgrading qiskit 0.6 to 0.7 has an issue as reported [here](https://github.com/Qiskit/qiskit-terra/issues/1599).
 If you want to upgrade qiskit 0.6 in your environment, I recommend the following commands.
 ```
-$ python3 -m venv ~/envs/your_qiskit
-$ source ~/envs/your_qiskit/bin/activate
-(your_qiskit)$ pip install -U pip wheel setuptools
-(your_qiskit)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
+$ python3 -m venv ~/envs/your_env
+$ source ~/envs/your_env/bin/activate
+(your_env)$ pip install -U pip wheel setuptools
+(your_env)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
 ... (use qiskit 0.6.1)
-(your_qiskit)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
-(your_qiskit)$ pip install qiskit    # clean install qiskit==0.7
+(your_env)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
+(your_env)$ pip install qiskit    # clean install qiskit==0.7
 ```
