@@ -87,7 +87,7 @@ $ python3 -m venv ~/envs/your_env
 $ source ~/envs/your_env/bin/activate
 (your_env)$ pip install -U pip wheel setuptools
 (your_env)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
-... (use qiskit 0.6.1)
+... use qiskit 0.6.1 ...
 (your_env)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
 (your_env)$ pip install qiskit    # clean install qiskit==0.7
 ```
