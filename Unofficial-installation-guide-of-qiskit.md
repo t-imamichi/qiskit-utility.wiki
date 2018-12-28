@@ -35,7 +35,7 @@ $ apt install python3 libpython3-dev python3-venv build-essential
 
 # Python virtual environment management
 I recommend to use a virtual environment management for Python such as venv and pyenv.
-You can make environments with different qiskit versions.
+You can switch between environments with different qiskit versions.
 I use [venv](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) in this guide.
 
 You can create a new environment "my_env" and activate it as follows.
