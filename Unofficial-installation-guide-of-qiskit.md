@@ -56,7 +56,7 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 ```
 $ python3 -m venv ~/envs/qiskit-0.6
 $ source ~/envs/qiskit-0.6/bin/activate
-(qiskit-0.6)$ pip install -U pip wheel setuptools
+(qiskit-0.6)$ python -m pip install -U pip wheel setuptools
 (qiskit-0.6)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
 ```
 
@@ -64,7 +64,7 @@ $ source ~/envs/qiskit-0.6/bin/activate
 ```
 $ python3 -m venv ~/envs/qiskit-0.7
 $ source ~/envs/qiskit-0.7/bin/activate
-(qiskit-0.7)$ pip install -U pip wheel setuptools
+(qiskit-0.7)$ python -m pip install -U pip wheel setuptools
 (qiskit-0.7)$ pip install qiskit qiskit-aqua notebook matplotlib 
 ```
 
@@ -86,7 +86,7 @@ If you want to upgrade qiskit 0.6 in your environment, I recommend the following
 ```
 $ python3 -m venv ~/envs/your_env
 $ source ~/envs/your_env/bin/activate
-(your_env)$ pip install -U pip wheel setuptools
+(your_env)$ python -m pip install -U pip wheel setuptools
 (your_env)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
 ... use qiskit 0.6.1 ...
 (your_env)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
