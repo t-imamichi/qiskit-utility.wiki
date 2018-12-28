@@ -6,7 +6,7 @@ I need to describe more details such as prerequisite components for each platfor
 and Python virtual environment management.
 
 I suppose the following platforms in this guide.
-- Windows 10 1804
+- Windows 10 1803
 - macOS High Sierra
 - Ubuntu 18.04, 18.10
 
