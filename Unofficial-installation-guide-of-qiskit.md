@@ -95,4 +95,4 @@ $ source ~/envs/your_env/bin/activate
 ```
 
 # Configure your credentials
-Follow the [official guide](https://github.com/Qiskit/qiskit/blob/master/doc/install.rst#configure-your-api-token-and-ibmq-credentials)
+Follow the [official guide](https://github.com/Qiskit/qiskit/blob/master/docs/install.rst#configure-your-api-token-and-ibmq-credentials)
