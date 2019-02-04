@@ -30,7 +30,7 @@ $ xcode-select --install
 ## Ubuntu
 - Python3 and libraries
 ```
-$ apt install python3 libpython3-dev python3-venv build-essential
+$ sudo apt install python3 libpython3-dev python3-venv build-essential
 ```
 
 # Python virtual environment management
