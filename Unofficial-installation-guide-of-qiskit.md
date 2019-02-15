@@ -38,6 +38,8 @@ I recommend to use a virtual environment management for Python such as venv and 
 You can switch between environments with different qiskit versions.
 I use [venv](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) in this guide.
 
+If Anaconda users install qiskit directly without an environment, an [error](https://github.com/Qiskit/qiskit-terra/issues/1641) may occur with sympy. So, I recommend a virtual environment management to Anaconda users too.
+
 You can create a new environment "my_env" and activate it as follows.
 ```
 (macOS and Ubuntu)
@@ -64,9 +66,11 @@ $ source ~/envs/qiskit-0.6/bin/activate
 ```
 $ python3 -m venv ~/envs/qiskit-0.7
 $ source ~/envs/qiskit-0.7/bin/activate
-(qiskit-0.7)$ python -m pip install -U pip wheel setuptools
+(qiskit-0.7)$ python -m pip install -U pip==19.0.1 wheel setuptools
 (qiskit-0.7)$ pip install qiskit qiskit-aqua notebook matplotlib 
 ```
+
+Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. See an [issue](https://github.com/Qiskit/qiskit/issues/78) for the details.
 
 ### Additional step for Windows
 
