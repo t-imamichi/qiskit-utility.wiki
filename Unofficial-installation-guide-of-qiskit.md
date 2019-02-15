@@ -70,7 +70,7 @@ $ source ~/envs/qiskit-0.7/bin/activate
 (qiskit-0.7)$ pip install qiskit qiskit-aqua notebook matplotlib 
 ```
 
-Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. See an [issue](https://github.com/Qiskit/qiskit/issues/78) for the details.
+Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. So, I install pip 19.0.1 in the example. See an [issue](https://github.com/Qiskit/qiskit/issues/78) for the details.
 
 ### Additional step for Windows
 
