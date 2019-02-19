@@ -90,7 +90,7 @@ If you want to upgrade qiskit 0.6 in your environment, I recommend the following
 ```
 $ python3 -m venv ~/envs/your_env
 $ source ~/envs/your_env/bin/activate
-(your_env)$ python -m pip install -U pip wheel setuptools
+(your_env)$ python -m pip install -U pip==19.0.1 wheel setuptools
 (your_env)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
 ... use qiskit 0.6.1 ...
 (your_env)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
