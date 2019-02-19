@@ -164,6 +164,7 @@ See the [release note](https://github.com/Qiskit/qiskit/releases/tag/0.7.2) of q
 > During installation, failing building the qiskit wheel is expected. This is intended.
 
 - `ChangedInMarshmallow3Warning` appears as follows. No problem. This warning will be removed in the upcoming version.
+  - Reference: https://github.com/Qiskit/qiskit-terra/issues/1782
 ```
 /.../lib/python3.6/site-packages/marshmallow/schema.py:364: ChangedInMarshmallow3Warning: strict=False is not recommended. In marshmallow 3.0, schemas will always be strict. See https://marshmallow.readthedocs.io/en/latest/upgrading.html#schemas-are-always-strict
   ChangedInMarshmallow3Warning
