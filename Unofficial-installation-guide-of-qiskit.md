@@ -127,6 +127,7 @@ q0_1: |0>─────┤ X ├┤M├─╫─
                     ║    
  c0_1: 0 ═══════════╩════
                          
+>>> # execute the circuit on a real device
 >>> from qiskit IBMQ
 >>> IBMQ.load_accounts()
 >>> print(IBMQ.backends())
@@ -136,6 +137,8 @@ q0_1: |0>─────┤ X ├┤M├─╫─
  <IBMQBackend('ibmq_qasm_simulator') from IBMQ()>]
 >>> print(execute(qc, backend=IBMQ.get_backend('ibmqx4')).result())
 Result(backend_name='ibmqx4', backend_version='1.0.0', date=datetime.datetime(2019, 2, 19, 5, 21, 3, tzinfo=tzutc()), execution_id='1f3a43ac-3406-11e9-87a9-305a3a7b72bd', header=Obj(backend_name='ibmqx4'), job_id='unknown', qobj_id='21b5d1e6-14c5-4506-9a24-d722327f5166', results=[ExperimentResult(data=ExperimentResultData(counts=Obj(0x0=449, 0x1=64, 0x2=55, 0x3=456)), header=Obj(clbit_labels=[['c0', 0], ['c0', 1]], compiled_circuit_qasm='OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[5];\ncreg c0[2];\nu2(0,pi) q[1];\ncx q[1],q[0];\nu2(0,pi) q[1];\nu2(0,pi) q[0];\nbarrier q[0],q[1];\nmeasure q[1] -> c0[1];\nmeasure q[0] -> c0[0];\n', creg_sizes=[['c0', 2]], memory_slots=2, n_qubits=5, name='circuit0', qreg_sizes=[['q', 5]], qubit_labels=[['q', 0], ['q', 1], ['q', 2], ['q', 3], ['q', 4]]), shots=1024, success=True)], status='Successful completion', success=True)
+
+>>> # execute the circuit on a simulator
 >>> from qiskit import Aer
 >>> Aer.backends()
 [<QasmSimulator('qasm_simulator') from AerProvider()>,
