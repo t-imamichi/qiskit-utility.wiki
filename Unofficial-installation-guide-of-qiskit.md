@@ -66,11 +66,11 @@ $ source ~/envs/qiskit-0.6/bin/activate
 ```
 $ python3 -m venv ~/envs/qiskit-0.7
 $ source ~/envs/qiskit-0.7/bin/activate
-(qiskit-0.7)$ python -m pip install -U pip==19.0.1 wheel setuptools
+(qiskit-0.7)$ python -m pip install -U pip wheel setuptools
 (qiskit-0.7)$ pip install qiskit qiskit-aqua notebook matplotlib 
 ```
 
-Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. So, I install pip 19.0.1 in the example. See an [issue](https://github.com/Qiskit/qiskit/issues/78) for the details.
+Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. See an [issue](https://github.com/Qiskit/qiskit/issues/78) if you have a trouble with them.
 
 ### Additional step for Windows
 
@@ -90,7 +90,7 @@ If you want to upgrade qiskit 0.6 in your environment, I recommend the following
 ```
 $ python3 -m venv ~/envs/your_env
 $ source ~/envs/your_env/bin/activate
-(your_env)$ python -m pip install -U pip==19.0.1 wheel setuptools
+(your_env)$ python -m pip install -U pip wheel setuptools
 (your_env)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
 ... using qiskit 0.6.1 ...
 (your_env)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
@@ -158,12 +158,16 @@ q0_1: |0>─────┤ X ├┤M├─╫─
 $ pip install qiskit
 ...
 Building wheels for collected packages: qiskit
-  Building wheel for qiskit (setup.py) ... done
+  Building wheel for qiskit (setup.py) ... error
+  running bdist_wheel
+  
+  ----------------------------------------
+  Failed building wheel for qiskit
   Running setup.py clean for qiskit
 Failed to build qiskit
 ...
 ```
-See the [release note](https://github.com/Qiskit/qiskit/releases/tag/0.7.2) of qiskit 0.7.2.
+See the [release note](https://github.com/Qiskit/qiskit/releases/tag/0.7.3) of qiskit 0.7.3.
 > During installation, failing building the qiskit wheel is expected. This is intended.
 
 - `ChangedInMarshmallow3Warning` appears as follows. No problem. This warning will be removed in the upcoming version.
