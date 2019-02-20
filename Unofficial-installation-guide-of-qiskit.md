@@ -1,7 +1,7 @@
 # Introduction
 
 This is an unofficial installation guide of qiskit as of Feb 20, 2019.
-Although there is an [official guide](https://github.com/Qiskit/qiskit/blob/master/doc/install.rst),
+Although there is an [official guide](https://github.com/Qiskit/qiskit/blob/master/docs/install.rst),
 I need to describe more details such as prerequisite components for each platform (Windows, macOS, Ubuntu)
 and Python virtual environment management.
 
