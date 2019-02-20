@@ -16,6 +16,7 @@ I suppose the following platforms in this guide.
 - Visual C++ runtime component (one of the following items)
   - [Microsoft Visual C++ Redistributable for Visual Studio 2017](https://go.microsoft.com/fwlink/?LinkId=746572)
   - [Microsoft Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-US/download/details.aspx?id=48145)
+  - (optional, if you need to build any binary)[Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) 
 - Python (I recommend 3.6 or later)
   - [Official build](https://www.python.org)
 
