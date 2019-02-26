@@ -174,7 +174,7 @@ $ source ~/envs/qiskit-0.7/bin/activate
 If you develop your programs on Pycharm, you need to register your environment to Pycharm.
 
 - File > Settings > Project > Project Interpreter > "Gear" mark > Add > Virtualenv Environment > Existing environment > Interpreter
-- Choose "python" of your environment
+- Choose "python" in your environment
 
 
 # FAQ
