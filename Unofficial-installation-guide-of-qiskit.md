@@ -58,8 +58,8 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 
 ## 0.7
 ```
-$ python3 -m venv ~/envs/qiskit-0.7
-$ source ~/envs/qiskit-0.7/bin/activate
+$ python3 -m venv /path/to/envs/qiskit-0.7
+$ source /path/to/envs/qiskit-0.7/bin/activate
 (qiskit-0.7)$ python -m pip install -U pip wheel setuptools
 (qiskit-0.7)$ pip install --prefer-binary qiskit qiskit-aqua notebook matplotlib 
 ```
@@ -69,8 +69,8 @@ Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. See an [is
 
 ## 0.6 (optional)
 ```
-$ python3 -m venv ~/envs/qiskit-0.6
-$ source ~/envs/qiskit-0.6/bin/activate
+$ python3 -m venv /path/to/envs/qiskit-0.6
+$ source /path/to/envs/qiskit-0.6/bin/activate
 (qiskit-0.6)$ python -m pip install -U pip wheel setuptools
 (qiskit-0.6)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
 ```
@@ -92,8 +92,8 @@ For example, if you use Python 3.7 on Windows, you download "numpy-1.15.4+mkl-cp
 Upgrading qiskit 0.6 to 0.7 has an issue as reported [here](https://github.com/Qiskit/qiskit-terra/issues/1599).
 If you want to upgrade qiskit 0.6 in your environment, I recommend the following commands. Note that `pip install -U qiskit` does not work in this case.
 ```
-$ python3 -m venv ~/envs/your_env
-$ source ~/envs/your_env/bin/activate
+$ python3 -m venv /path/to/envs/your_env
+$ source /path/to/envs/your_env/bin/activate
 (your_env)$ python -m pip install -U pip wheel setuptools
 (your_env)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
 ... using qiskit 0.6.1 ...
@@ -105,7 +105,7 @@ $ source ~/envs/your_env/bin/activate
 # Configure your credentials
 - Register your token (replace 'MY_API_TOKEN' and 'MY_QCONSOLE_URL' with your token and URL). You run the following script just once. Qiskit generates `qiskitrc` file including your credentials.
 ```
-$ source ~/envs/qiskit-0.7/bin/activate
+$ source /path/to/envs/qiskit-0.7/bin/activate
 (qiskit-0.7) $ python
 >>> from qiskit import IBMQ
 >>> IBMQ.save_account('MY_API_TOKEN')                     # IBM Q Experience users
@@ -166,7 +166,7 @@ $ git clone https://github.com/Qiskit/qiskit-tutorials.git
 - Start Jupyter notebook
 ```
 $ cd qiskit-tutorials
-$ source ~/envs/qiskit-0.7/bin/activate
+$ source /path/envs/qiskit-0.7/bin/activate
 (qiskit-0.7) $ jupyter notebook
 ```
 
