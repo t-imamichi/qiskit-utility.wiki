@@ -173,7 +173,7 @@ $ source ~/envs/qiskit-0.7/bin/activate
 # Configure Pycharm
 If you develop your programs on Pycharm, you need to register your environment to Pycharm.
 
-- File > Settings > Project > Project Interpreter > "Gear" mark > Add > Existing environment > Interpreter
+- File > Settings > Project > Project Interpreter > "Gear" mark > Add > Virtualenv Environment > Existing environment > Interpreter
 - Choose "python" of your environment
 
 
