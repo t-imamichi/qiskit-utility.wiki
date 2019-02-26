@@ -61,7 +61,7 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 $ python3 -m venv ~/envs/qiskit-0.7
 $ source ~/envs/qiskit-0.7/bin/activate
 (qiskit-0.7)$ python -m pip install -U pip wheel setuptools
-(qiskit-0.7)$ pip install qiskit qiskit-aqua notebook matplotlib 
+(qiskit-0.7)$ pip install --prefer-binary qiskit qiskit-aqua notebook matplotlib 
 ```
 
 Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. See an [issue](https://github.com/Qiskit/qiskit/issues/78) if you have a trouble with them.
