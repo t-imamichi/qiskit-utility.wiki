@@ -170,6 +170,13 @@ $ source ~/envs/qiskit-0.7/bin/activate
 (qiskit-0.7) $ jupyter notebook
 ```
 
+# Configure Pycharm
+If you develop your programs on Pycharm, you need to register your environment to Pycharm.
+
+- File > Settings > Project > Project Interpreter > "Gear" mark > Add > Existing environment > Interpreter
+- Choose "python" of your environment
+
+
 # FAQ
 - When installing qiskit, 'Failed to build qiskit' appears as follows. It is an intentional behavior. No problem.
 ```
