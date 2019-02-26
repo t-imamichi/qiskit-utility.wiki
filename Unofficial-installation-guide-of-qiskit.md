@@ -18,7 +18,7 @@ I suppose the following platforms in this guide.
   - [Microsoft Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-US/download/details.aspx?id=48145)
 - Python (I recommend 3.6 or later)
   - [Official build](https://www.python.org)
-- (Optional, if you need to build any binary)[Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) 
+- (Optional, if you need to build any binary) [Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) 
 
 
 ## macOS
