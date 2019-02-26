@@ -175,6 +175,7 @@ If you develop your programs on Pycharm, you need to register your environment t
 
 - File > Settings > Project > Project Interpreter > "Gear" mark > Add > Virtualenv Environment > Existing environment > Interpreter
 - Choose "python" in your environment
+  - usually located in /path/to/envs/qiskit-0.7/bin/python (macOS and Linux), \path\to\envs\qiskit-0.7\Scripts\python.exe
 
 
 # FAQ
