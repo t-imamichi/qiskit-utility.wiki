@@ -45,12 +45,12 @@ If Anaconda users install qiskit directly without an environment, an [error](htt
 You can create a new environment "my_env" and activate it as follows.
 ```
 (macOS and Ubuntu)
-$ python3 -m venv /path/to/my_env
-$ source /path/to/my_env/bin/activate
+$ python3 -m venv /path/to/my_env  # make an environment (only first time)
+$ source /path/to/my_env/bin/activate  # activate an environment
 
 (Windows)
-$ python -m venv \path\to\my_env
-$ \path\to\my_env\Scripts\activate
+$ python -m venv \path\to\my_env  # make an environment (only first time)
+$ \path\to\my_env\Scripts\activate  # activate an environment
 ```
 I show sample scripts for macOS and Ubuntu in the following sections. Note that Windows users need to change them accordingly.
 
