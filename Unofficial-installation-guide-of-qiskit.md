@@ -67,7 +67,7 @@ $ source ~/envs/qiskit-0.7/bin/activate
 Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. See an [issue](https://github.com/Qiskit/qiskit/issues/78) if you have a trouble with them.
 
 
-## 0.6
+## 0.6 (optional)
 ```
 $ python3 -m venv ~/envs/qiskit-0.6
 $ source ~/envs/qiskit-0.6/bin/activate
