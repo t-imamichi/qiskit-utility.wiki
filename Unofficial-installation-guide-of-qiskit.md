@@ -156,6 +156,19 @@ q0_1: |0>─────┤ X ├┤M├─╫─
 ```
 - See the [official guide](https://github.com/Qiskit/qiskit/blob/master/docs/install.rst#configure-your-api-token-and-ibmq-credentials) for the details.
 
+# Try tutorials
+
+- Clone the repository
+```
+$ git clone https://github.com/Qiskit/qiskit-tutorials.git
+```
+- Start Jupyter notebook
+```
+$ cd qiskit-tutorials
+$ source ~/envs/qiskit-0.7/bin/activate
+(qiskit-0.7) $ jupyter notebook
+```
+
 # FAQ
 - When installing qiskit, 'Failed to build qiskit' appears as follows. It is an intentional behavior. No problem.
 ```
