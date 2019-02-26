@@ -105,7 +105,8 @@ $ source ~/envs/your_env/bin/activate
 # Configure your credentials
 - Register your token (replace 'MY_API_TOKEN' and 'MY_QCONSOLE_URL' with your token and URL). You run the following script just once. Qiskit generates `qiskitrc` file including your credentials.
 ```
-$ python
+$ source ~/envs/qiskit-0.7/bin/activate
+(qiskit-0.7) $ python
 >>> from qiskit import IBMQ
 >>> IBMQ.save_account('MY_API_TOKEN')                     # IBM Q Experience users
 >>> IBMQ.save_account('MY_API_TOKEN', 'MY_QCONSOLE_URL')  # IBM Q Console users (Q Network or Q Hub members only) 
@@ -113,7 +114,7 @@ $ python
 ```
 - Load your accounts when you run your script. You can call IBM Q APIs if you run `IBMQ.load_accounts()`.
 ```
-$ python
+(qiskit-0.7) $ python
 >>> from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister, execute
 >>> qr = QuantumRegister(2)
 >>> cr = ClassicalRegister(2)
