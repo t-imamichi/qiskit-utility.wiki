@@ -42,16 +42,24 @@ I use [venv](https://packaging.python.org/tutorials/installing-packages/#creatin
 
 If Anaconda users install qiskit directly without an environment, an [error](https://github.com/Qiskit/qiskit-terra/issues/1641) may occur with sympy. So, I recommend a virtual environment management to Anaconda users too.
 
-You can create a new environment "my_env" and activate it as follows.
+You can create a new environment "my_env" as follows. You need to do it only once.
 ```
 (macOS and Ubuntu)
-$ python3 -m venv /path/to/my_env  # make an environment (only first time)
+$ python3 -m venv /path/to/my_env  # make an environment
+
+(Windows)
+$ python -m venv \path\to\my_env  # make an environment
+```
+
+You can activate your environment as follows.
+```
+(macOS and Ubuntu)
 $ source /path/to/my_env/bin/activate  # activate an environment
 
 (Windows)
-$ python -m venv \path\to\my_env  # make an environment (only first time)
 $ \path\to\my_env\Scripts\activate  # activate an environment
 ```
+
 I show sample scripts for macOS and Ubuntu in the following sections. Note that Windows users need to change them accordingly.
 
 # Qiskit
