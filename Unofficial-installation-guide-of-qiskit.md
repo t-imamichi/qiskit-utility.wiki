@@ -158,6 +158,7 @@ q0_1: |0>─────┤ X ├┤M├─╫─
 {'00': 520, '11': 504}
 ```
 - See the [official guide](https://github.com/Qiskit/qiskit/blob/master/docs/install.rst#configure-your-api-token-and-ibmq-credentials) for the details.
+- If you get an error when calling `IBMQ.load_accounts()`, check whether your credentials in `~/.qiskit/qiskitrc` file are correct. If not, remove `qiskitrc` and try `IBMQ.save_account()` with correct one again.
 
 # Try tutorials
 
