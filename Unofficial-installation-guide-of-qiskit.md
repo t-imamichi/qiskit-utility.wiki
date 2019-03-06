@@ -179,6 +179,14 @@ If you develop your programs on Pycharm, you need to register your environment t
 - Choose "python" in your environment
   - usually located in /path/to/envs/qiskit/bin/python (macOS and Linux), \path\to\envs\qiskit\Scripts\python.exe
 
+# Qiskit on Google Colab
+If you want to use Qiskit on [Google Colaboratory](https://colab.research.google.com/), you need a workaround for a while. [An issue](https://github.com/Qiskit/qiskit-aer/issues/65) will be resolved in the upcoming version.
+
+```
+!pip install -U qiskit qiskit-aqua
+!cp /usr/local/lib/python3.6/site-packages/*.so /usr/local/lib/python3.6/dist-packages/
+```
+
 
 # FAQ
 - When installing qiskit, 'Failed to build qiskit' appears as follows. It is an intentional behavior. No problem.
