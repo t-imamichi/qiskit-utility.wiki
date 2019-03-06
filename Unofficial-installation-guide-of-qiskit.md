@@ -62,14 +62,14 @@ $ \path\to\my_env\Scripts\activate  # activate an environment
 
 I show sample scripts for macOS and Ubuntu in the following sections. Note that Windows users need to change them accordingly.
 
-# Qiskit
+# Install Qiskit
 
-## 0.7
+## 0.7 or later
 ```
-$ python3 -m venv /path/to/envs/qiskit-0.7
-$ source /path/to/envs/qiskit-0.7/bin/activate
-(qiskit-0.7)$ python -m pip install -U pip wheel setuptools
-(qiskit-0.7)$ pip install --prefer-binary qiskit qiskit-aqua notebook matplotlib 
+$ python3 -m venv /path/to/envs/qiskit
+$ source /path/to/envs/qiskit/bin/activate
+(qiskit)$ python -m pip install -U pip wheel setuptools
+(qiskit)$ pip install --prefer-binary qiskit qiskit-aqua notebook matplotlib 
 ```
 
 Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. See an [issue](https://github.com/Qiskit/qiskit/issues/78) if you have a trouble with them.
@@ -93,28 +93,22 @@ You need to download and install a relevant numpy wheel in the following link.
 For example, if you use Python 3.7 on Windows, you download "numpy-1.15.4+mkl-cp37-cp37m-win_amd64.whl" and install it as follows.
 ```
 # after you install qiskit
-(qiskit-0.7)$ pip install numpy-1.15.4+mkl-cp37-cp37m-win_amd64.whl
+(qiskit)$ pip install numpy-1.15.4+mkl-cp37-cp37m-win_amd64.whl
 ```
 
-### Upgrading 0.6 to 0.7
-Upgrading qiskit 0.6 to 0.7 has an issue as reported [here](https://github.com/Qiskit/qiskit-terra/issues/1599).
-If you want to upgrade qiskit 0.6 in your environment, I recommend the following commands. Note that `pip install -U qiskit` does not work in this case.
+
+# Upgrade Qiskit
 ```
-$ python3 -m venv /path/to/envs/your_env
-$ source /path/to/envs/your_env/bin/activate
-(your_env)$ python -m pip install -U pip wheel setuptools
-(your_env)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
-... using qiskit 0.6.1 ...
-(your_env)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
-(your_env)$ pip install qiskit    # clean install qiskit==0.7
-... using qiskit 0.7 ...
+$ source /path/to/envs/qiskit/bin/activate
+(qiskit)$ pip install -U qiskit qiskit-aqua
 ```
+
 
 # Configure your credentials
 - Register your token (replace 'MY_API_TOKEN' and 'MY_QCONSOLE_URL' with your token and URL). You run the following script just once. Qiskit generates `qiskitrc` file including your credentials.
 ```
-$ source /path/to/envs/qiskit-0.7/bin/activate
-(qiskit-0.7) $ python
+$ source /path/to/envs/qiskit/bin/activate
+(qiskit) $ python
 >>> from qiskit import IBMQ
 >>> IBMQ.save_account('MY_API_TOKEN')                     # IBM Q Experience users
 >>> IBMQ.save_account('MY_API_TOKEN', 'MY_QCONSOLE_URL')  # IBM Q Console users (Q Network or Q Hub members only) 
@@ -122,7 +116,7 @@ $ source /path/to/envs/qiskit-0.7/bin/activate
 ```
 - Load your accounts when you run your script. You can call IBM Q APIs if you run `IBMQ.load_accounts()`.
 ```
-(qiskit-0.7) $ python
+(qiskit) $ python
 >>> from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister, execute
 >>> qr = QuantumRegister(2)
 >>> cr = ClassicalRegister(2)
@@ -174,8 +168,8 @@ $ git clone https://github.com/Qiskit/qiskit-tutorials.git
 - Start Jupyter notebook
 ```
 $ cd qiskit-tutorials
-$ source /path/envs/qiskit-0.7/bin/activate
-(qiskit-0.7) $ jupyter notebook
+$ source /path/envs/qiskit/bin/activate
+(qiskit) $ jupyter notebook
 ```
 
 # Configure Pycharm
@@ -183,7 +177,7 @@ If you develop your programs on Pycharm, you need to register your environment t
 
 - File > Settings > Project > Project Interpreter > "Gear" mark > Add > Virtualenv Environment > Existing environment > Interpreter
 - Choose "python" in your environment
-  - usually located in /path/to/envs/qiskit-0.7/bin/python (macOS and Linux), \path\to\envs\qiskit-0.7\Scripts\python.exe
+  - usually located in /path/to/envs/qiskit/bin/python (macOS and Linux), \path\to\envs\qiskit\Scripts\python.exe
 
 
 # FAQ
@@ -209,4 +203,18 @@ See the [release note](https://github.com/Qiskit/qiskit/releases/tag/0.7.3) of q
 ```
 /.../lib/python3.6/site-packages/marshmallow/schema.py:364: ChangedInMarshmallow3Warning: strict=False is not recommended. In marshmallow 3.0, schemas will always be strict. See https://marshmallow.readthedocs.io/en/latest/upgrading.html#schemas-are-always-strict
   ChangedInMarshmallow3Warning
+```
+
+## Upgrading 0.6 to 0.7
+Upgrading qiskit 0.6 to 0.7 has an issue as reported [here](https://github.com/Qiskit/qiskit-terra/issues/1599).
+If you want to upgrade qiskit 0.6 in your environment, I recommend the following commands. Note that `pip install -U qiskit` does not work in this case.
+```
+$ python3 -m venv /path/to/envs/your_env
+$ source /path/to/envs/your_env/bin/activate
+(your_env)$ python -m pip install -U pip wheel setuptools
+(your_env)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
+... using qiskit 0.6.1 ...
+(your_env)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
+(your_env)$ pip install qiskit    # clean install qiskit==0.7
+... using qiskit 0.7 ...
 ```
