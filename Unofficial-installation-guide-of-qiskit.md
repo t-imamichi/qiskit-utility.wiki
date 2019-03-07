@@ -11,6 +11,9 @@ I suppose the following platforms in this guide.
 - Ubuntu 18.04, 18.10
 
 # Prerequisites
+
+If you use Google Colaboratory, you need just a browser. See [Qiskit on Google Colab](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#qiskit-on-google-colab). The following instructions are for those who install qiskit locally.
+
 ## Windows
 
 - Visual C++ runtime component (one of the following items)
