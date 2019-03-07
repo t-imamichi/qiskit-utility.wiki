@@ -83,7 +83,7 @@ Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. See an [is
 $ python3 -m venv /path/to/envs/qiskit-0.6
 $ source /path/to/envs/qiskit-0.6/bin/activate
 (qiskit-0.6)$ python -m pip install -U pip wheel setuptools
-(qiskit-0.6)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
+(qiskit-0.6)$ pip install --prefer-binary qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
 ```
 
 
