@@ -1,9 +1,8 @@
 # Introduction
 
 This is an unofficial installation guide of qiskit as of Mar 6, 2019.
-Although there is an [official guide](https://github.com/Qiskit/qiskit/blob/master/docs/install.rst),
-I need to describe more details such as prerequisite components for each platform (Windows, macOS, Ubuntu)
-and Python virtual environment management.
+Although there is an [official documentation](https://qiskit.org/documentation/install.html),
+I describe more details for those who use the official build of Python rather than Anaconda Python for each platform (Windows, macOS, Ubuntu). I recommend Anaconda users to follow the [the official documentation](https://qiskit.org/documentation/install.html).
 
 I suppose the following platforms in this guide.
 - Windows 10 1803, 1809
