@@ -103,7 +103,7 @@ For example, if you use Python 3.7 on Windows, you download "numpy-1.15.4+mkl-cp
 # Upgrade Qiskit
 ```
 $ source /path/to/envs/qiskit/bin/activate
-(qiskit)$ pip install -U qiskit qiskit-aqua
+(qiskit)$ pip install -U --prefer-binary qiskit qiskit-aqua
 ```
 
 
