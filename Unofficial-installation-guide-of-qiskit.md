@@ -85,6 +85,9 @@ $ source /path/to/envs/qiskit-0.6/bin/activate
 (qiskit-0.6)$ pip install --prefer-binary qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
 ```
 
+## Development version (Github)
+See [this section](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#work-with-the-development-version-of-qiskit)
+
 
 ### Additional step for Windows
 
