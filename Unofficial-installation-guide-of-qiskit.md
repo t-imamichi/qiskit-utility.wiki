@@ -193,6 +193,25 @@ If you want to use Qiskit on [Google Colaboratory](https://colab.research.google
 ```
 
 
+# Work with the development version of Qiskit
+If you want to contribute to Qiskit, you need to install the development version of Qiskit by cloning the Github repository. The following is an example to install the development version of Qiskit Terra and Aqua in a new environment 'qiskit-dev'.
+```
+$ git clone git@github.com:(your account)/qiskit-terra.git
+$ git clone git@github.com:(your account)/qiskit-aqua.git
+$ python3 -m venv /path/to/envs/qiskit-dev
+$ source /path/to/envs/qiskit-dev/bin/activate
+(qiskit-dev)$ python -m pip install -U pip wheel setuptools
+(qiskit-dev)$ pip install cython 
+(qiskit-dev)$ cd qiskit-terra
+(qiskit-dev)$ git checkout (your Terra branch)
+(qiskit-dev)$ pip install -e .
+(qiskit-dev)$ cd ../qiskit-aqua
+(qiskit-dev)$ git checkout (your Aqua branch)
+(qiskit-dev)$ pip install -e .
+```
+
+
+ 
 # FAQ
 - When installing qiskit, 'Failed to build qiskit' appears as follows. It is an intentional behavior. No problem.
 ```
