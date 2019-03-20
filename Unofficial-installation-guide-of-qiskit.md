@@ -6,7 +6,7 @@ I need to describe more details such as prerequisite components for each platfor
 and Python virtual environment management.
 
 I suppose the following platforms in this guide.
-- Windows 10 1803
+- Windows 10 1803, 1809
 - macOS High Sierra
 - Ubuntu 18.04, 18.10
 
@@ -19,10 +19,10 @@ If you use Google Colaboratory, you need just a browser. See [Qiskit on Google C
 - Visual C++ runtime component (one of the following items)
   - [Microsoft Visual C++ Redistributable for Visual Studio 2017](https://go.microsoft.com/fwlink/?LinkId=746572)
   - [Microsoft Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-US/download/details.aspx?id=48145)
-- Python (I recommend 3.6 or later)
+- Python (I recommend 3.6)
   - [Official build](https://www.python.org)
+  - There is a [issue](https://github.com/Qiskit/qiskit-aer/issues/80) around Aer with Python 3.7
 - (Optional, if you need to build any binary) [Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) 
-
 
 ## macOS
 - Xcode command line tools
