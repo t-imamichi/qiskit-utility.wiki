@@ -161,7 +161,7 @@ q0_1: |0>─────┤ X ├┤M├─╫─
 >>> print(result.get_counts())
 {'00': 520, '11': 504}
 ```
-- See the [official guide](https://github.com/Qiskit/qiskit/blob/master/docs/install.rst#configure-your-api-token-and-ibmq-credentials) for the details.
+- See the [official documentation](https://qiskit.org/documentation/install.html#access-ibm-q-devices) for the details.
 
 
 # Try tutorials
