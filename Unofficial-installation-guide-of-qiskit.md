@@ -95,7 +95,7 @@ You need to download and install a relevant numpy wheel in the following link.
 
 For example, if you use Python 3.6 on Windows, you download "numpy-1.15.4+mkl-cp36-cp36m-win_amd64.whl" and install it as follows.
 ```
-# after you install qiskit
+# before you install qiskit
 (qiskit)$ pip install numpy-1.15.4+mkl-cp36-cp36m-win_amd64.whl
 ```
 
