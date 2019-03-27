@@ -2,8 +2,7 @@
 
 - [Introduction](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#introduction)
 - [Prerequisites](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#prerequisites)
-- [Virtual env](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#python-virtual-environment-management)
-- [Install](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#install-qiskit)
+- [Install](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#python-virtual-environment-management)
 - [Upgrade](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#upgrade-qiskit)
 - [Configure (credentials, etc.)](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#configure-your-credentials)
 - [FAQ](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#faq)
