@@ -30,6 +30,7 @@ If you use Google Colaboratory, you need just a browser. See [Qiskit on Google C
   - [Microsoft Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-US/download/details.aspx?id=48145)
 - Python (I recommend 3.6)
   - [Official build](https://www.python.org)
+    - [Using Python on Windows](https://docs.python.org/3/using/windows.html)
   - There is a [issue](https://github.com/Qiskit/qiskit-aer/issues/80) around Aer with Python 3.7
 - (Optional, if you need to build any binary) [Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) 
 
