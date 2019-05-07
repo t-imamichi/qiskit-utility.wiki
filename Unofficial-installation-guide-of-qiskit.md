@@ -89,8 +89,8 @@ $ source /path/to/envs/qiskit/bin/activate
 ```
 $ python3 -m venv /path/to/envs/qiskit-0.8
 $ source /path/to/envs/qiskit-0.8/bin/activate
-(qiskit-0.6)$ python -m pip install -U pip wheel setuptools
-(qiskit-0.6)$ pip install qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
+(qiskit-0.8)$ python -m pip install -U pip wheel setuptools
+(qiskit-0.8)$ pip install qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
 ```
 
 ## Development version (Github)
