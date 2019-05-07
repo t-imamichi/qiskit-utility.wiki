@@ -213,11 +213,11 @@ If you develop your programs on Pycharm, you need to register your environment t
   - usually located in /path/to/envs/qiskit/bin/python (macOS and Linux), \path\to\envs\qiskit\Scripts\python.exe (Windows)
 
 # Qiskit on Google Colab
-If you want to use Qiskit on [Google Colaboratory](https://colab.research.google.com/), you need a workaround for a while. [An issue](https://github.com/Qiskit/qiskit-aer/issues/65) will be resolved in the upcoming version. The following script installs the up-to-date version of qiskit on Colab.
+If you want to use Qiskit on [Google Colaboratory](https://colab.research.google.com/), you need a workaround for a while. [An issue](https://github.com/Qiskit/qiskit-aer/issues/65) will be resolved in qiskit 0.9. The following script installs the up-to-date version of qiskit on Colab.
 
 ```
-!pip install -U qiskit
-!cp /usr/local/lib/python3.6/site-packages/*.so /usr/local/lib/python3.6/dist-packages/
+%pip install qiskit
+!cp /usr/local/lib/python3.6/site-packages/*.so /usr/local/lib/python3.6/dist-packages/ # for qiskit 0.8
 ```
 
 
