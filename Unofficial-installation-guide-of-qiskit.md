@@ -165,6 +165,16 @@ q0_1: |0>─────┤ X ├┤M├─╫─
  c0_0: 0 ═══════════╬══╩═
                     ║    
  c0_1: 0 ═══════════╩════
+
+>>> # execute the circuit on a simulator
+>>> from qiskit import Aer
+>>> Aer.backends()
+[<QasmSimulator('qasm_simulator') from AerProvider()>,
+ <StatevectorSimulator('statevector_simulator') from AerProvider()>,
+ <UnitarySimulator('unitary_simulator') from AerProvider()>]
+>>> result = execute(qc, backend=Aer.get_backend('qasm_simulator')).result()
+>>> print(result.get_counts())
+{'00': 520, '11': 504}
                          
 >>> # execute the circuit on a real device
 >>> from qiskit import IBMQ
@@ -178,16 +188,6 @@ q0_1: |0>─────┤ X ├┤M├─╫─
 ... It may take a long time ...
 >>> print(result.get_counts())
 {'10': 61, '00': 447, '11': 443, '01': 73}
-
->>> # execute the circuit on a simulator
->>> from qiskit import Aer
->>> Aer.backends()
-[<QasmSimulator('qasm_simulator') from AerProvider()>,
- <StatevectorSimulator('statevector_simulator') from AerProvider()>,
- <UnitarySimulator('unitary_simulator') from AerProvider()>]
->>> result = execute(qc, backend=Aer.get_backend('qasm_simulator')).result()
->>> print(result.get_counts())
-{'00': 520, '11': 504}
 ```
 - See the [official documentation](https://qiskit.org/documentation/install.html#access-ibm-q-devices) for the details.
 
