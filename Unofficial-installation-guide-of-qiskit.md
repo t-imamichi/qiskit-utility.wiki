@@ -90,7 +90,7 @@ $ source /path/to/envs/qiskit/bin/activate
 ```
 
 ### Lightweight installation (without qiskit aqua and chemistry)
-If you want to the basic functionality of qiskit, you can install the core package only.
+If you want only the basic functionality of qiskit, you can install the core package only.
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
