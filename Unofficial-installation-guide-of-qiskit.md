@@ -1,3 +1,5 @@
+This is an unofficial installation guide of qiskit as of May 7, 2019.
+
 # Index
 
 - [Introduction](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#introduction)
@@ -10,7 +12,6 @@
 
 # Introduction
 
-This is an unofficial installation guide of qiskit as of May 7, 2019.
 Although there is an [official documentation](https://qiskit.org/documentation/install.html),
 I describe the details for those who use the official build of Python rather than Anaconda Python for each platform (Windows, macOS, Ubuntu). I recommend Anaconda users to follow the [the official documentation](https://qiskit.org/documentation/install.html). Note that I do not recommend pyenv because I saw some troubles with Qiskit.
 
