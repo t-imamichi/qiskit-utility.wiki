@@ -164,7 +164,7 @@ q0_1: |0>─────┤ X ├┤M├─╫─
  c0_1: 0 ═══════════╩════
                          
 >>> # execute the circuit on a real device
->>> from qiskit IBMQ
+>>> from qiskit import IBMQ
 >>> IBMQ.load_accounts()
 >>> print(IBMQ.backends())
 [<IBMQBackend('ibmqx4') from IBMQ()>,
