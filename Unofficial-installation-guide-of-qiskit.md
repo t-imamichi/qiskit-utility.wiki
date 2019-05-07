@@ -81,7 +81,7 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 ## 0.10 or later
 ### Full installation
 Since qiskit 0.9, the meta package `qiskit` includes qiskit-aqua and qiskit-chemistry.
-If you need everything, see the following commands.
+If you need everything, see the following steps.
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
@@ -126,10 +126,14 @@ For example, if you use Python 3.6 on Windows, you download "numpy-1.15.4+mkl-cp
 
 
 # Upgrade Qiskit
+You can upgrade qiskit as follows. Note that I recommend the following steps only for minor version-ups.
 ```
+# Minor version up
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ pip install -U qiskit
 ```
+
+If a major version-up shows up, I recommend to create a new virtual environment to test the new functionality. It is because the new version may break the compatibility to the previous versions.
 
 
 # Configure your credentials
