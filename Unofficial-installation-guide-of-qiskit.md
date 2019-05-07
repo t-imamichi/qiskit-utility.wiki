@@ -78,7 +78,7 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 
 # Install Qiskit
 
-## 0.10 or later
+## 0.9 or later
 ### Full installation
 Since qiskit 0.9, the meta package `qiskit` includes qiskit-aqua and qiskit-chemistry.
 If you need everything, see the following steps.
