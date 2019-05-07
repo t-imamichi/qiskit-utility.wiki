@@ -128,7 +128,6 @@ For example, if you use Python 3.6 on Windows, you download "numpy-1.15.4+mkl-cp
 # Upgrade Qiskit
 You can upgrade qiskit as follows. Note that I recommend the following steps only for minor version-ups.
 ```
-# Minor version up
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ pip install -U qiskit
 ```
