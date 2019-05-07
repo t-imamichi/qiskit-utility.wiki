@@ -77,12 +77,12 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 
 # Install Qiskit
 
-## 0.9 or later
+## 0.10 or later
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install --prefer-binary qiskit notebook matplotlib 
+(qiskit)$ pip install qiskit notebook matplotlib 
 ```
 
 ## 0.8 (optional)
@@ -90,7 +90,7 @@ $ source /path/to/envs/qiskit/bin/activate
 $ python3 -m venv /path/to/envs/qiskit-0.8
 $ source /path/to/envs/qiskit-0.8/bin/activate
 (qiskit-0.6)$ python -m pip install -U pip wheel setuptools
-(qiskit-0.6)$ pip install --prefer-binary qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
+(qiskit-0.6)$ pip install qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
 ```
 
 ## Development version (Github)
