@@ -95,8 +95,8 @@ If you want to the basic functionality of qiskit, you can install the core packa
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install --prefer-binary qiskit-terra qiskit-aer qiskit-ignis notebook matplotlib # (moderate)
-(qiskit)$ pip install --prefer-binary qiskit-terra notebook matplotlib # (minimal) 
+(qiskit)$ pip install --prefer-binary qiskit-terra qiskit-ibmq-provider qiskit-aer qiskit-ignis notebook matplotlib # (moderate)
+(qiskit)$ pip install --prefer-binary qiskit-terra qiskit-ibmq-provider notebook matplotlib # (minimal) 
 ```
 
 
