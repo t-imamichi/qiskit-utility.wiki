@@ -77,23 +77,20 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 
 # Install Qiskit
 
-## 0.7 or later
+## 0.9 or later
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install --prefer-binary qiskit qiskit-aqua notebook matplotlib 
+(qiskit)$ pip install --prefer-binary qiskit notebook matplotlib 
 ```
 
-Note that installation of qiskit 0.7.2 has a problem with pip 19.0.2. See an [issue](https://github.com/Qiskit/qiskit/issues/78) if you have a trouble with them.
-
-
-## 0.6 (optional)
+## 0.8 (optional)
 ```
-$ python3 -m venv /path/to/envs/qiskit-0.6
-$ source /path/to/envs/qiskit-0.6/bin/activate
+$ python3 -m venv /path/to/envs/qiskit-0.8
+$ source /path/to/envs/qiskit-0.8/bin/activate
 (qiskit-0.6)$ python -m pip install -U pip wheel setuptools
-(qiskit-0.6)$ pip install --prefer-binary qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
+(qiskit-0.6)$ pip install --prefer-binary qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
 ```
 
 ## Development version (Github)
@@ -116,7 +113,7 @@ For example, if you use Python 3.6 on Windows, you download "numpy-1.15.4+mkl-cp
 # Upgrade Qiskit
 ```
 $ source /path/to/envs/qiskit/bin/activate
-(qiskit)$ pip install -U --prefer-binary qiskit qiskit-aqua
+(qiskit)$ pip install -U --prefer-binary qiskit
 ```
 
 
@@ -248,18 +245,4 @@ See the [release note](https://github.com/Qiskit/qiskit/releases/tag/0.7.3) of q
 ```
 /.../lib/python3.6/site-packages/marshmallow/schema.py:364: ChangedInMarshmallow3Warning: strict=False is not recommended. In marshmallow 3.0, schemas will always be strict. See https://marshmallow.readthedocs.io/en/latest/upgrading.html#schemas-are-always-strict
   ChangedInMarshmallow3Warning
-```
-
-## Upgrading 0.6 to 0.7
-Upgrading qiskit 0.6 to 0.7 has an issue as reported [here](https://github.com/Qiskit/qiskit-terra/issues/1599).
-If you want to upgrade qiskit 0.6 in your environment, I recommend the following commands. Note that `pip install -U qiskit` does not work in this case.
-```
-$ python3 -m venv /path/to/envs/your_env
-$ source /path/to/envs/your_env/bin/activate
-(your_env)$ python -m pip install -U pip wheel setuptools
-(your_env)$ pip install qiskit==0.6.1 qiskit-aqua==0.3.1 notebook 
-... using qiskit 0.6.1 ...
-(your_env)$ pip uninstall qiskit  # uninstall qiskit==0.6.1
-(your_env)$ pip install qiskit    # clean install qiskit==0.7
-... using qiskit 0.7 ...
 ```
