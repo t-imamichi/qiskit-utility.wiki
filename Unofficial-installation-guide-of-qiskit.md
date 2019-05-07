@@ -78,6 +78,9 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 # Install Qiskit
 
 ## 0.10 or later
+### Full installation
+Since qiskit 0.9, the meta package `qiskit` includes qiskit-aqua and qiskit-chemistry.
+If you need everything, see the following commands.
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
@@ -85,12 +88,23 @@ $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ pip install qiskit notebook matplotlib 
 ```
 
+### Lightweight installation (without qiskit aqua and chemistry)
+If you want to the basic functionality of qiskit, you can install the core package only.
+```
+$ python3 -m venv /path/to/envs/qiskit
+$ source /path/to/envs/qiskit/bin/activate
+(qiskit)$ python -m pip install -U pip wheel setuptools
+(qiskit)$ pip install --prefer-binary qiskit-terra qiskit-aer qiskit-ignis notebook matplotlib # (moderate)
+(qiskit)$ pip install --prefer-binary qiskit-terra notebook matplotlib # (minimal) 
+```
+
+
 ## 0.8 (optional)
 ```
 $ python3 -m venv /path/to/envs/qiskit-0.8
 $ source /path/to/envs/qiskit-0.8/bin/activate
 (qiskit-0.8)$ python -m pip install -U pip wheel setuptools
-(qiskit-0.8)$ pip install qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
+(qiskit-0.8)$ pip install --prefer-binary qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
 ```
 
 ## Development version (Github)
