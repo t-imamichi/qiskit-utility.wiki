@@ -132,7 +132,7 @@ $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ pip install -U qiskit
 ```
 
-If a major version-up shows up, I recommend to create a new virtual environment to test the new functionality. It is because the new version may break the compatibility to the previous versions.
+If a major version-up is released, I recommend to create a new virtual environment to test the new functionality. It is because the new version may break the compatibility to the previous versions.
 
 
 # Configure your credentials
@@ -213,7 +213,7 @@ If you develop your programs on Pycharm, you need to register your environment t
   - usually located in /path/to/envs/qiskit/bin/python (macOS and Linux), \path\to\envs\qiskit\Scripts\python.exe (Windows)
 
 # Qiskit on Google Colab
-If you want to use Qiskit on [Google Colaboratory](https://colab.research.google.com/), you need a workaround for a while. [An issue](https://github.com/Qiskit/qiskit-aer/issues/65) will be resolved in qiskit 0.9. The following script installs the up-to-date version of qiskit on Colab.
+If you want to use Qiskit on [Google Colaboratory](https://colab.research.google.com/), you need a workaround for a while. [An issue](https://github.com/Qiskit/qiskit-aer/issues/65) is resolved in qiskit 0.9. The following script installs the up-to-date version of qiskit on Colab.
 
 ```
 %pip install qiskit
