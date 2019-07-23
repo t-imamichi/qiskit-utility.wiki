@@ -138,6 +138,8 @@ If a major version-up is released, I recommend to create a new virtual environme
 
 
 # Configure your credentials
+Since July 2019, you need to update your credential once. See [the official guide](https://github.com/Qiskit/qiskit-ibmq-provider/#updating-your-ibm-q-experience-credentials).
+
 - Register your token (replace 'MY_API_TOKEN' and 'MY_QCONSOLE_URL' with your token and URL). You run the following script just once. Qiskit generates `qiskitrc` file including your credentials.
 ```
 $ source /path/to/envs/qiskit/bin/activate
