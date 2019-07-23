@@ -29,10 +29,9 @@ If you use Google Colaboratory, you need just a browser. See [Qiskit on Google C
 - Visual C++ runtime component (one of the following items)
   - [Microsoft Visual C++ Redistributable for Visual Studio 2017](https://go.microsoft.com/fwlink/?LinkId=746572)
   - [Microsoft Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-US/download/details.aspx?id=48145)
-- Python (I recommend 3.6)
+- Python
   - [Official build](https://www.python.org)
     - [Using Python on Windows](https://docs.python.org/3/using/windows.html)
-  - There is a [issue](https://github.com/Qiskit/qiskit-aer/issues/80) around Aer with Python 3.7
 - (Optional, if you need to build any binary) [Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) 
 
 ## macOS
@@ -78,16 +77,20 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 
 # Install Qiskit
 
-## 0.9 or later
+## 0.11 or later
 ### Full installation
 Since qiskit 0.9, the meta package `qiskit` includes qiskit-aqua and qiskit-chemistry.
+But, the meta package does not always keep the latest qiskit-aqua.
 If you need everything, see the following steps.
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
-(qiskit)$ python -m pip install -U pip wheel setuptools
+(qiskit)$ python -m pip install -U "pip!=19.2" wheel setuptools
 (qiskit)$ pip install qiskit notebook matplotlib 
+(qiskit)$ pip install -U qiskit-aqua
 ```
+
+Note: pip 19.2 has an [issue](https://github.com/pypa/pip/issues/6772).
 
 ### Lightweight installation (without qiskit aqua and chemistry)
 If you want only the basic functionality of qiskit, you can install the core packages only.
