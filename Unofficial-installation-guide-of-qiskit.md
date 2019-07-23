@@ -39,7 +39,7 @@ If you use Google Colaboratory, you need just a browser. See [Qiskit on Google C
 ```
 $ xcode-select --install
 ```
-- Python (I recommend 3.6 or later)
+- Python
   - [Official build](https://www.python.org)
  
 ## Ubuntu
