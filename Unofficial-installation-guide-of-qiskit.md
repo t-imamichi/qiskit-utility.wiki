@@ -1,4 +1,4 @@
-This is an unofficial installation guide of qiskit as of May 7, 2019.
+This is an unofficial installation guide of qiskit as of July 23, 2019.
 
 # Index
 
@@ -77,31 +77,29 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 
 # Install Qiskit
 
-## 0.11 or later
-### Full installation
-Since qiskit 0.9, the meta package `qiskit` includes qiskit-aqua and qiskit-chemistry.
-But, the meta package does not always keep the latest qiskit-aqua.
-If you need everything, see the following steps.
-```
-$ python3 -m venv /path/to/envs/qiskit
-$ source /path/to/envs/qiskit/bin/activate
-(qiskit)$ python -m pip install -U "pip!=19.2" wheel setuptools
-(qiskit)$ pip install qiskit notebook matplotlib 
-(qiskit)$ pip install -U qiskit-aqua
-```
-
 Note: pip 19.2 has an [issue](https://github.com/pypa/pip/issues/6772).
+
+## 0.11 or later
 
 ### Lightweight installation (without qiskit aqua and chemistry)
 If you want only the basic functionality of qiskit, you can install the core packages only.
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
-(qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install --prefer-binary qiskit-terra qiskit-ibmq-provider qiskit-aer qiskit-ignis notebook matplotlib # (moderate)
-(qiskit)$ pip install --prefer-binary qiskit-terra qiskit-ibmq-provider notebook matplotlib # (minimal) 
+(qiskit)$ python -m pip install -U "pip!=19.2" wheel setuptools
+(qiskit)$ pip install qiskit-terra qiskit-ibmq-provider qiskit-aer notebook matplotlib
 ```
 
+### Full installation
+Since qiskit 0.9, the meta package `qiskit` includes qiskit-aqua and qiskit-chemistry.
+Note that the meta package does not always follow the latest qiskit-aqua.
+If you need the latest version of everything, see the following steps.
+```
+$ python3 -m venv /path/to/envs/qiskit
+$ source /path/to/envs/qiskit/bin/activate
+(qiskit)$ python -m pip install -U "pip!=19.2" wheel setuptools
+(qiskit)$ pip install qiskit qiskit-aqua notebook matplotlib 
+```
 
 ## 0.8 (optional)
 ```
@@ -121,10 +119,10 @@ Qiskit-aqua depends on [CVXOPT](https://cvxopt.org) and its binary for Windows r
 You need to download and install a relevant numpy wheel in the following link.
 - https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 
-For example, if you use Python 3.6 on Windows, you download "numpy-1.15.4+mkl-cp36-cp36m-win_amd64.whl" and install it as follows.
+For example, if you use Python 3.6 on Windows, you download "numpy-1.16.4+mkl-cp36-cp36m-win_amd64.whl" and install it as follows.
 ```
 # before you install qiskit
-(qiskit)$ pip install numpy-1.15.4+mkl-cp36-cp36m-win_amd64.whl
+(qiskit)$ pip install numpy-1.16.4+mkl-cp36-cp36m-win_amd64.whl
 ```
 
 
@@ -133,6 +131,7 @@ You can upgrade qiskit as follows. Note that I recommend the following steps onl
 ```
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ pip install -U qiskit
+(qiskit)$ pip install -U qiskit-aqua  # if you have aqua too
 ```
 
 If a major version-up is released, I recommend to create a new virtual environment to test the new functionality. It is because the new version may break the compatibility to the previous versions.
@@ -241,8 +240,6 @@ $ source /path/to/envs/qiskit-dev/bin/activate
 (qiskit-dev)$ pip install -e .
 ```
 
-
- 
 # FAQ
 - When installing qiskit, 'Failed to build qiskit' appears as follows. It is an intentional behavior. No problem.
 ```
