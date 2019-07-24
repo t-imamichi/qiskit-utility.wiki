@@ -75,7 +75,7 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 
 # Install Qiskit
 
-Note: pip 19.2 has an [issue](https://github.com/pypa/pip/issues/6772).
+Note: pip 19.2 has a [bug](https://github.com/pypa/pip/issues/6772).
 
 ## 0.11 or later
 
@@ -84,7 +84,7 @@ If you want only the basic functionality of qiskit, you can install the core pac
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
-(qiskit)$ python -m pip install -U "pip!=19.2" wheel setuptools
+(qiskit)$ python -m pip install -U pip wheel setuptools
 (qiskit)$ pip install qiskit-terra qiskit-ibmq-provider qiskit-aer notebook matplotlib
 ```
 
@@ -95,7 +95,7 @@ If you need the latest version of everything, see the following steps.
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
-(qiskit)$ python -m pip install -U "pip!=19.2" wheel setuptools
+(qiskit)$ python -m pip install -U pip wheel setuptools
 (qiskit)$ pip install qiskit qiskit-aqua notebook matplotlib 
 ```
 
