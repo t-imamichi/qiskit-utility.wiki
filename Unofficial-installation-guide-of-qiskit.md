@@ -90,13 +90,13 @@ $ source /path/to/envs/qiskit/bin/activate
 
 ### Full installation
 Since qiskit 0.9, the meta package `qiskit` includes qiskit-aqua and qiskit-chemistry.
-Note that the meta package does not always follow the latest qiskit-aqua.
+Note that the meta package does not always follow the latest qiskit-aqua and qiskit-ibmq-provider.
 If you need the latest version of everything, see the following steps.
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install qiskit qiskit-aqua notebook matplotlib 
+(qiskit)$ pip install qiskit qiskit-aqua qiskit-ibmq-provider notebook matplotlib 
 ```
 
 ## 0.8 (optional)
