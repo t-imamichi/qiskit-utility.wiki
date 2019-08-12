@@ -104,11 +104,8 @@ $ source /path/to/envs/qiskit/bin/activate
 $ python3 -m venv /path/to/envs/qiskit-0.8
 $ source /path/to/envs/qiskit-0.8/bin/activate
 (qiskit-0.8)$ python -m pip install -U pip wheel setuptools
-(qiskit-0.8)$ pip install --prefer-binary qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
+(qiskit-0.8)$ pip install qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
 ```
-
-## Development version (Github)
-See [this section](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#work-with-the-development-version-of-qiskit)
 
 ## Qiskit on Google Colab
 You can install Qiskit on [Google Colaboratory](https://colab.research.google.com/) as follows.
@@ -116,6 +113,27 @@ You can install Qiskit on [Google Colaboratory](https://colab.research.google.co
 ```
 %pip install qiskit
 ```
+
+## Development version of Qiskit
+If you want to contribute to Qiskit, you need to install the development version of Qiskit by cloning the Github repository. The following is an example to install the development version of Qiskit Terra and Aqua in a new environment 'qiskit-dev'.
+
+```
+$ git clone git@github.com:(your account)/qiskit-terra.git  # your cloned repository of Terra
+$ git clone git@github.com:(your account)/qiskit-aqua.git   # your cloned repository of Aqua
+$ python3 -m venv /path/to/envs/qiskit-dev
+$ source /path/to/envs/qiskit-dev/bin/activate
+(qiskit-dev)$ python -m pip install -U pip wheel setuptools
+(qiskit-dev)$ pip install cython 
+(qiskit-dev)$ cd qiskit-terra
+(qiskit-dev)$ git checkout (your Terra branch)
+(qiskit-dev)$ pip install -e .
+(qiskit-dev)$ cd ../qiskit-aqua
+(qiskit-dev)$ git checkout (your Aqua branch)
+(qiskit-dev)$ pip install -e .
+```
+
+If you want to build Aer by yourself, see the [contributing guide for Aer](https://github.com/Qiskit/qiskit-aer/blob/master/CONTRIBUTING.md).
+
 
 ### Additional step for Windows
 
@@ -219,23 +237,6 @@ If you develop your programs on Pycharm, you need to register your environment t
 - File > Settings > Project > Project Interpreter > "Gear" mark > Add > Virtualenv Environment > Existing environment > Interpreter
 - Choose "python" in your environment
   - usually located in /path/to/envs/qiskit/bin/python (macOS and Linux), \path\to\envs\qiskit\Scripts\python.exe (Windows)
-
-# Work with the development version of Qiskit
-If you want to contribute to Qiskit, you need to install the development version of Qiskit by cloning the Github repository. The following is an example to install the development version of Qiskit Terra and Aqua in a new environment 'qiskit-dev'.
-```
-$ git clone git@github.com:(your account)/qiskit-terra.git
-$ git clone git@github.com:(your account)/qiskit-aqua.git
-$ python3 -m venv /path/to/envs/qiskit-dev
-$ source /path/to/envs/qiskit-dev/bin/activate
-(qiskit-dev)$ python -m pip install -U pip wheel setuptools
-(qiskit-dev)$ pip install cython 
-(qiskit-dev)$ cd qiskit-terra
-(qiskit-dev)$ git checkout (your Terra branch)
-(qiskit-dev)$ pip install -e .
-(qiskit-dev)$ cd ../qiskit-aqua
-(qiskit-dev)$ git checkout (your Aqua branch)
-(qiskit-dev)$ pip install -e .
-```
 
 # FAQ
 - When installing qiskit, 'Failed to build qiskit' appears as follows. It is an intentional behavior. No problem.
