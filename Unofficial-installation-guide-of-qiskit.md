@@ -110,6 +110,12 @@ $ source /path/to/envs/qiskit-0.8/bin/activate
 ## Development version (Github)
 See [this section](https://github.com/t-imamichi/qiskit-utility/wiki/Unofficial-installation-guide-of-qiskit#work-with-the-development-version-of-qiskit)
 
+## Qiskit on Google Colab
+You can install Qiskit on [Google Colaboratory](https://colab.research.google.com/) as follows.
+
+```
+%pip install qiskit
+```
 
 ### Additional step for Windows
 
@@ -213,15 +219,6 @@ If you develop your programs on Pycharm, you need to register your environment t
 - File > Settings > Project > Project Interpreter > "Gear" mark > Add > Virtualenv Environment > Existing environment > Interpreter
 - Choose "python" in your environment
   - usually located in /path/to/envs/qiskit/bin/python (macOS and Linux), \path\to\envs\qiskit\Scripts\python.exe (Windows)
-
-# Qiskit on Google Colab
-If you want to use Qiskit on [Google Colaboratory](https://colab.research.google.com/), you need a workaround for a while. [An issue](https://github.com/Qiskit/qiskit-aer/issues/65) is resolved in qiskit 0.9. The following script installs the up-to-date version of qiskit on Colab.
-
-```
-%pip install qiskit
-!cp /usr/local/lib/python3.6/site-packages/*.so /usr/local/lib/python3.6/dist-packages/ # for qiskit 0.8
-```
-
 
 # Work with the development version of Qiskit
 If you want to contribute to Qiskit, you need to install the development version of Qiskit by cloning the Github repository. The following is an example to install the development version of Qiskit Terra and Aqua in a new environment 'qiskit-dev'.
