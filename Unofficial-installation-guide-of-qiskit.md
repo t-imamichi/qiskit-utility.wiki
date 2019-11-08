@@ -223,11 +223,11 @@ Error checking job status using websocket, retrying using HTTP.
 
 - Clone the repository
 ```
-$ git clone https://github.com/Qiskit/qiskit-tutorials.git
+$ git clone https://github.com/Qiskit/qiskit-iqx-tutorials.git
 ```
 - Start Jupyter notebook
 ```
-$ cd qiskit-tutorials
+$ cd qiskit-iqx-tutorials
 $ source /path/envs/qiskit/bin/activate
 (qiskit) $ jupyter notebook
 ```
