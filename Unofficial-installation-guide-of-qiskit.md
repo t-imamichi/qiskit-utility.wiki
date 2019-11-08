@@ -167,8 +167,8 @@ $ source /path/to/envs/qiskit/bin/activate
 >>> IBMQ.save_account('MY_API_TOKEN')
 >>> exit()
 ```
-- Load your accounts when you run your script. You can call IBM Q APIs if you run `IBMQ.load_accounts()`.
-  - If you get an error when calling `IBMQ.load_accounts()`, check whether your credentials in `~/.qiskit/qiskitrc` file are correct. If not, remove `qiskitrc` and try `IBMQ.save_account()` with correct ones again.
+- Load your account when you run your script. You can call IBM Q APIs if you run `IBMQ.load_account()`.
+  - If you get an error when calling `IBMQ.load_account()`, check whether your credentials in `~/.qiskit/qiskitrc` file are correct. If not, remove `qiskitrc` and try `IBMQ.save_account()` with correct ones again.
 ```
 (qiskit) $ python
 >>> from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister, execute
