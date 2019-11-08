@@ -164,8 +164,7 @@ Since July 2019, you need to update your credential once. See [the official guid
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit) $ python
 >>> from qiskit import IBMQ
->>> IBMQ.save_account('MY_API_TOKEN')                     # IBM Q Experience users
->>> IBMQ.save_account('MY_API_TOKEN', 'MY_QCONSOLE_URL')  # IBM Q Console users (Q Network or Q Hub members only) 
+>>> IBMQ.save_account('MY_API_TOKEN')
 >>> exit()
 ```
 - Load your accounts when you run your script. You can call IBM Q APIs if you run `IBMQ.load_accounts()`.
@@ -201,16 +200,21 @@ q0_1: |0>─────┤ X ├┤M├─╫─
                          
 >>> # execute the circuit on a real device
 >>> from qiskit import IBMQ
->>> IBMQ.load_accounts()
->>> print(IBMQ.backends())
-[<IBMQBackend('ibmqx4') from IBMQ()>,
- <IBMQBackend('ibmqx2') from IBMQ()>,
- <IBMQBackend('ibmq_16_melbourne') from IBMQ()>,
- <IBMQBackend('ibmq_qasm_simulator') from IBMQ()>]
->>> result = execute(qc, backend=IBMQ.get_backend('ibmqx4')).result()
+>>> provider = IBMQ.load_account()
+>>> print(provider.backends())
+[<IBMQSimulator('ibmq_qasm_simulator') from IBMQ(hub='ibm-q', group='open', project='main')>,
+ <IBMQBackend('ibmqx2') from IBMQ(hub='ibm-q', group='open', project='main')>,
+ <IBMQBackend('ibmq_16_melbourne') from IBMQ(hub='ibm-q', group='open', project='main')>,
+ <IBMQBackend('ibmq_vigo') from IBMQ(hub='ibm-q', group='open', project='main')>,
+ <IBMQBackend('ibmq_ourense') from IBMQ(hub='ibm-q', group='open', project='main')>,
+ <IBMQBackend('ibmq_london') from IBMQ(hub='ibm-q', group='open', project='main')>,
+ <IBMQBackend('ibmq_burlington') from IBMQ(hub='ibm-q', group='open', project='main')>,
+ <IBMQBackend('ibmq_essex') from IBMQ(hub='ibm-q', group='open', project='main')>]
+>>> result = execute(qc, backend=provider.get_backend('ibmq_vigo')).result()
+Error checking job status using websocket, retrying using HTTP.
 ... It may take a long time ...
 >>> print(result.get_counts())
-{'10': 61, '00': 447, '11': 443, '01': 73}
+{'01': 10, '00': 579, '10': 10, '11': 425}
 ```
 - See the [official documentation](https://qiskit.org/documentation/install.html#access-ibm-q-devices) for the details.
 
