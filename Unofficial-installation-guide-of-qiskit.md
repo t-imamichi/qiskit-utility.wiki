@@ -1,4 +1,4 @@
-This is an unofficial installation guide of qiskit as of Aug 12, 2019.
+This is an unofficial installation guide of qiskit as of Nov 8, 2019.
 
 # Index
 
@@ -90,13 +90,11 @@ $ source /path/to/envs/qiskit/bin/activate
 
 ### Full installation
 Since qiskit 0.9, the meta package `qiskit` includes qiskit-aqua and qiskit-chemistry.
-Note that the meta package does not always follow the latest qiskit-aqua and qiskit-ibmq-provider.
-If you need the latest version of everything, see the following steps.
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install qiskit qiskit-aqua qiskit-ibmq-provider notebook matplotlib 
+(qiskit)$ pip install qiskit notebook matplotlib 
 ```
 
 ## 0.8 (optional)
@@ -153,7 +151,6 @@ You can upgrade qiskit as follows. Note that I recommend the following steps onl
 ```
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ pip install -U qiskit
-(qiskit)$ pip install -U qiskit-aqua  # if you have aqua too
 ```
 
 If a major version-up is released, I recommend to create a new virtual environment to test the new functionality. It is because the new version may break the compatibility to the previous versions.
