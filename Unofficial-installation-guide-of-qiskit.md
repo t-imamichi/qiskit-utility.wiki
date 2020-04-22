@@ -152,6 +152,7 @@ For example, if you use Python 3.6 on Windows, you download "numpy-1.16.4+mkl-cp
 You can upgrade qiskit as follows. Note that I recommend the following steps only for minor version-ups.
 ```
 $ source /path/to/envs/qiskit/bin/activate
+(qiskit)$ python -m pip install -U pip wheel setuptools
 (qiskit)$ pip install -U qiskit
 ```
 
