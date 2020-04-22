@@ -243,26 +243,4 @@ If you develop your programs on Pycharm, you need to register your environment t
   - usually located in /path/to/envs/qiskit/bin/python (macOS and Linux), \path\to\envs\qiskit\Scripts\python.exe (Windows)
 
 # FAQ
-- When installing qiskit, 'Failed to build qiskit' appears as follows. It is an intentional behavior. No problem.
-```
-$ pip install qiskit
-...
-Building wheels for collected packages: qiskit
-  Building wheel for qiskit (setup.py) ... error
-  running bdist_wheel
-  
-  ----------------------------------------
-  Failed building wheel for qiskit
-  Running setup.py clean for qiskit
-Failed to build qiskit
-...
-```
-See the [release note](https://github.com/Qiskit/qiskit/releases/tag/0.7.3) of qiskit 0.7.3.
-> During installation, failing building the qiskit wheel is expected. This is intended.
-
-- `ChangedInMarshmallow3Warning` appears as follows. No problem. This warning will be removed in the upcoming version.
-  - Reference: https://github.com/Qiskit/qiskit-terra/issues/1782
-```
-/.../lib/python3.6/site-packages/marshmallow/schema.py:364: ChangedInMarshmallow3Warning: strict=False is not recommended. In marshmallow 3.0, schemas will always be strict. See https://marshmallow.readthedocs.io/en/latest/upgrading.html#schemas-are-always-strict
-  ChangedInMarshmallow3Warning
-```
+-
