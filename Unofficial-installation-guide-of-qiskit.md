@@ -1,4 +1,4 @@
-This is an unofficial installation guide of qiskit as of Nov 8, 2019.
+This is an unofficial installation guide of qiskit as of May 13, 2020.
 
 # Index
 
@@ -77,21 +77,11 @@ I show sample scripts for macOS and Ubuntu in the following sections. Note that 
 
 # Install Qiskit
 
-Note: pip 19.2 has a [bug](https://github.com/pypa/pip/issues/6772).
+You need pip 19 or newer to install the binary package of Aer.
+If you have a build issue of Aer, please check the pip version.
+See the [the official documentation](https://qiskit.org/documentation/install.html) for more information.
 
-## 0.11 or later
-
-### Lightweight installation (without qiskit aqua and chemistry)
-If you want only the basic functionality of qiskit, you can install the core packages only.
-```
-$ python3 -m venv /path/to/envs/qiskit
-$ source /path/to/envs/qiskit/bin/activate
-(qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install qiskit-terra qiskit-ibmq-provider qiskit-aer notebook matplotlib
-```
-
-### Full installation
-Since qiskit 0.9, the meta package `qiskit` includes qiskit-aqua and qiskit-chemistry.
+## Full installation
 ```
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
@@ -99,12 +89,13 @@ $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ pip install qiskit notebook matplotlib 
 ```
 
-## 0.8 (optional)
+## Lightweight installation (without qiskit aqua)
+If you want only the basic functionality of qiskit, you can install the core packages only.
 ```
-$ python3 -m venv /path/to/envs/qiskit-0.8
-$ source /path/to/envs/qiskit-0.8/bin/activate
-(qiskit-0.8)$ python -m pip install -U pip wheel setuptools
-(qiskit-0.8)$ pip install qiskit==0.8.1 qiskit-aqua==0.4.1 notebook matplotlib 
+$ python3 -m venv /path/to/envs/qiskit
+$ source /path/to/envs/qiskit/bin/activate
+(qiskit)$ python -m pip install -U pip wheel setuptools
+(qiskit)$ pip install qiskit-terra qiskit-ibmq-provider qiskit-aer notebook matplotlib
 ```
 
 ## Qiskit on Google Colab
