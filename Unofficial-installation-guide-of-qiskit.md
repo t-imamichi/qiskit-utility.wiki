@@ -32,8 +32,7 @@ If you use Google Colaboratory, you need just a browser. See [Qiskit on Google C
 - Python
   - [Official build](https://www.python.org)
     - [Using Python on Windows](https://docs.python.org/3/using/windows.html)
-  - Python 3.7 is preferable
-    - Qiskit on Python 3.8 has some [issues](https://github.com/Qiskit/qiskit/issues/758)
+  - If you want to use CPLEX with Aqua, you need to install Python 3.6 or 3.7.
 - (Optional, if you need to build any binary) [Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) 
 
 ## macOS
