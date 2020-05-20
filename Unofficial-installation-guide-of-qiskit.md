@@ -16,9 +16,9 @@ Although there is an [official documentation](https://qiskit.org/documentation/i
 I describe the details for those who use the official build of Python rather than Anaconda Python for each platform (Windows, macOS, Ubuntu). I recommend Anaconda users to follow the [the official documentation](https://qiskit.org/documentation/install.html). Note that I do not recommend pyenv because I saw some troubles with Qiskit.
 
 I suppose the following platforms in this guide.
-- Windows 10 1809
-- macOS High Sierra
-- Ubuntu 18.04 or later
+- Windows 10 1809 or newer
+- macOS High Sierra or newer
+- Ubuntu 18.04 or newer
 
 # Prerequisites
 
