@@ -53,6 +53,7 @@ $ sudo apt install python3 libpython3-dev python3-venv build-essential
 I strongly recommend to use a virtual environment management for Python such as venv.
 You can switch between environments with different qiskit versions.
 I use [venv](https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments) in this guide.
+If you use Anaconda, please take a look at an article ["Using pip ina conda environment"](https://www.anaconda.com/blog/using-pip-in-a-conda-environment).
 
 You can create a new environment "my_env" as follows. You need to do it only once.
 ```
