@@ -86,7 +86,7 @@ See the [the official documentation](https://qiskit.org/documentation/install.ht
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install qiskit notebook matplotlib juypter ipywidgets seaborn pygments
+(qiskit)$ pip install qiskit[visualization]
 ```
 
 ## Lightweight installation (without qiskit aqua)
@@ -95,7 +95,7 @@ If you want only the basic functionality of qiskit, you can install the core pac
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install qiskit-terra qiskit-ibmq-provider qiskit-aer notebook matplotlib juypter ipywidgets seaborn pygments
+(qiskit)$ pip install qiskit-terra qiskit-ibmq-provider qiskit-aer notebook matplotlib pylatexenc
 ```
 
 ## Qiskit on Google Colab
