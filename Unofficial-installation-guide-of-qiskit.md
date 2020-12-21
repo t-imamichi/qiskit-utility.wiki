@@ -86,7 +86,7 @@ See the [the official documentation](https://qiskit.org/documentation/install.ht
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install qiskit[visualization]
+(qiskit)$ pip install 'qiskit[visualization]'
 ```
 
 ## Lightweight installation (without qiskit aqua)
