@@ -1,4 +1,4 @@
-This is an unofficial installation guide of qiskit as of May 13, 2020.
+This is an unofficial installation guide of qiskit as of April 23, 2021.
 
 # Index
 
