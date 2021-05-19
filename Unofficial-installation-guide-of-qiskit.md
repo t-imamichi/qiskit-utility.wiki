@@ -113,11 +113,10 @@ $ git clone git@github.com:(your account)/qiskit-terra.git  # your cloned reposi
 $ python3 -m venv /path/to/envs/qiskit-dev
 $ source /path/to/envs/qiskit-dev/bin/activate
 (qiskit-dev)$ python -m pip install -U pip wheel setuptools
-(qiskit-dev)$ pip install cython 
 (qiskit-dev)$ cd qiskit-terra
 (qiskit-dev)$ git checkout (your Terra branch)
-(qiskit-dev)$ pip install -e .
-(qiskit-dev)$ pip install qiskit-aer # if necessary
+(qiskit-dev)$ pip install -e .[visualization]
+(qiskit-dev)$ pip install qiskit-aer
 ```
 
 If you want to build Aer by yourself, see the [contributing guide for Aer](https://github.com/Qiskit/qiskit-aer/blob/master/CONTRIBUTING.md).
