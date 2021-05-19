@@ -95,7 +95,7 @@ If you want only the basic functionality of qiskit, you can install the core pac
 $ python3 -m venv /path/to/envs/qiskit
 $ source /path/to/envs/qiskit/bin/activate
 (qiskit)$ python -m pip install -U pip wheel setuptools
-(qiskit)$ pip install qiskit-terra[visualization] qiskit-ibmq-provider qiskit-aer notebook
+(qiskit)$ pip install 'qiskit-terra[visualization]' qiskit-ibmq-provider qiskit-aer notebook
 ```
 
 ## Qiskit on Google Colab
@@ -115,7 +115,7 @@ $ source /path/to/envs/qiskit-dev/bin/activate
 (qiskit-dev)$ python -m pip install -U pip wheel setuptools
 (qiskit-dev)$ cd qiskit-terra
 (qiskit-dev)$ git checkout (your Terra branch)
-(qiskit-dev)$ pip install -e .[visualization]
+(qiskit-dev)$ pip install -e '.[visualization]'
 (qiskit-dev)$ pip install qiskit-aer
 ```
 
