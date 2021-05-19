@@ -110,16 +110,12 @@ If you want to contribute to Qiskit, you need to install the development version
 
 ```
 $ git clone git@github.com:(your account)/qiskit-terra.git  # your cloned repository of Terra
-$ git clone git@github.com:(your account)/qiskit-aqua.git   # your cloned repository of Aqua
 $ python3 -m venv /path/to/envs/qiskit-dev
 $ source /path/to/envs/qiskit-dev/bin/activate
 (qiskit-dev)$ python -m pip install -U pip wheel setuptools
 (qiskit-dev)$ pip install cython 
 (qiskit-dev)$ cd qiskit-terra
 (qiskit-dev)$ git checkout (your Terra branch)
-(qiskit-dev)$ pip install -e .
-(qiskit-dev)$ cd ../qiskit-aqua
-(qiskit-dev)$ git checkout (your Aqua branch)
 (qiskit-dev)$ pip install -e .
 ```
 
